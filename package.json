@@ -1,0 +1,20 @@
+{
+  "name": "outdooriq",
+  "version": "1.0.0",
+  "description": "Weather-based outdoor activity recommendation application",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.119.2",
+    "body-parser": "^2.4.0",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
